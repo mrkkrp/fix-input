@@ -1,8 +1,8 @@
 # Fix Input
 
-[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
+[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](https://www.gnu.org/licenses/gpl-3.0.txt)
 [![MELPA](https://melpa.org/packages/fix-input-badge.svg)](https://melpa.org/#/fix-input)
-[![CI](https://github.com/mrkkrp/fix-input/actions/workflows/ci.yaml/badge.svg)](https://github.com/mrkkrp/fix-input/actions/workflows/ci.yaml)
+[![MELPA Stable](https://stable.melpa.org/packages/fix-input-badge.svg)](https://stable.melpa.org/#/fix-input)
 
 Let's suppose you have switched to an alternative keyboard layout. Chances
 are you're going to use that layout everywhere, not only in Emacs, so you
